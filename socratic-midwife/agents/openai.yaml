@@ -1,0 +1,7 @@
+interface:
+  display_name: "苏格拉底产婆术"
+  short_description: "苏格拉底式追问：一次一问、坚持反谄媚、不替用户思考"
+  default_prompt: "Use $socratic-midwife to question me one question at a time about: "
+
+policy:
+  allow_implicit_invocation: false
