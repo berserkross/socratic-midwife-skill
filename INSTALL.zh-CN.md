@@ -7,7 +7,7 @@
 - 覆盖同名技能前先备份。
 - 本技能只接受显式调用；不要把它写进 CLAUDE.md / AGENTS.md 变成每轮常驻。
 - 安装过程不触碰任何 API Key、endpoint 或权限。
-- 目标版本：0.1.0。
+- 目标版本：0.1.1。
 
 ## Claude Code
 
@@ -41,7 +41,13 @@
 
 ## DeepTutor
 
-按设计不安装。DT 内置 `teacher` 人格本身就是苏格拉底式；再装一个苏格拉底技能可能改变其默认教学行为。若日后确实需要，装进工作区 `skills/` 目录，并先确认是否要设 `always`。
+- 目标：system 工作区的技能目录 `<DEEPTUTOR_DATA>/data/user/workspaces/<system 工作区 id>/skills/socratic-midwife/`（用 `.runtime/workspaces.sqlite3` 里的 `SELECT id,payload FROM workspaces` 查 kind=system 的那条）。
+- 步骤：
+  1. 复制整个目录。
+  2. DT 实时读取技能目录，无需重启。**不要**设 `always: true`。
+- 验证：在 DT 里说 `用苏格拉底追问：<主题>`，应加载技能并只问一个问题。
+- 回滚：删除该目录。
+- 备注：DT 没有斜杠命令，模型只读 name + description 后自己 `read_skill`，触发强度比硬命令弱一档；description 里要写清“何时用、何时不用”。
 
 ## Agent 自安装提示词
 

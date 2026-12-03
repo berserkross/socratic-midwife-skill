@@ -29,7 +29,7 @@ Copy the `socratic-midwife/` folder into your harness skill root:
 | Claude Code | `~/.claude/skills/` |
 | Codex | `~/.agents/skills/` or `~/.codex/skills/` |
 | DSH | `~/.agents/skills/` or `<DSH_HOME>/skills/` |
-| DeepTutor | not supported by design (its teacher persona is already Socratic) |
+| DeepTutor | system workspace `skills/` (description-triggered, no slash command) |
 
 See [INSTALL.md](INSTALL.md) for per-harness steps, verification and rollback.
 
@@ -60,7 +60,7 @@ Full rules: [SKILL.md](socratic-midwife/SKILL.md).
 
 ## Versioning
 
-SemVer, see [CHANGELOG.md](CHANGELOG.md). Current: 0.1.0.
+SemVer, see [CHANGELOG.md](CHANGELOG.md). Current: 0.1.1.
 
 ## License
 

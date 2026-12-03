@@ -1,13 +1,16 @@
 ---
 name: socratic-midwife
-description: 苏格拉底式追问（产婆术）。仅在用户显式调用时使用：/socratic-midwife、$socratic-midwife，或明确说“用苏格拉底追问/产婆术/socratic”。默认对话模式：一次只问一个问题，坚持反谄媚、不替用户思考；用户说“结构化/五段/一次性”时输出五段式。未被显式调用时绝不主动使用。
+description: 苏格拉底式追问（产婆术）。仅在用户显式调用时使用：/socratic-midwife、$socratic-midwife，或明确说“用苏格拉底追问/产婆术/socratic”。默认对话模式：一次只问一个问题，坚持反谄媚、不替用户思考；用户说“结构化/五段/一次性”时输出五段式。未被显式调用时绝不主动使用。当用户说“用苏格拉底追问 / 产婆术 / socratic”时使用；不用于事实查询、紧急操作或用户明确要答案的场合。
 disable-model-invocation: true
 user-invocable: true
+tags:
+- learning
+- tool
 ---
 
 # 苏格拉底产婆术
 
-版本：0.1.0
+版本：0.1.1
 
 ## 0. 边界（先读这一节）
 

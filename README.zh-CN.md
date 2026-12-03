@@ -29,7 +29,7 @@ socratic-midwife/
 | Claude Code | `~/.claude/skills/` |
 | Codex | `~/.agents/skills/` 或 `~/.codex/skills/` |
 | DSH | `~/.agents/skills/` 或 `<DSH_HOME>/skills/` |
-| DeepTutor | 按设计不安装（其 teacher 人格本身就是苏格拉底式） |
+| DeepTutor | system 工作区的 `skills/`（描述匹配触发，无斜杠命令） |
 
 逐宿主的安装、验证与回滚见 [INSTALL.zh-CN.md](INSTALL.zh-CN.md)。
 
@@ -60,7 +60,7 @@ socratic-midwife/
 
 ## 版本
 
-SemVer，见 [CHANGELOG.md](CHANGELOG.md)。当前 0.1.0。
+SemVer，见 [CHANGELOG.md](CHANGELOG.md)。当前 0.1.1。
 
 ## 许可
 

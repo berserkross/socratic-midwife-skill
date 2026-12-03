@@ -7,7 +7,7 @@
 - Back up existing skills before overwriting anything with the same name.
 - The skill is explicit-invocation only. Do not add it to a CLAUDE.md/AGENTS.md that forces it on every turn.
 - No API keys, endpoints or permissions are touched by this install.
-- Target version: 0.1.0.
+- Target version: 0.1.1.
 
 ## Claude Code
 
@@ -41,7 +41,13 @@
 
 ## DeepTutor
 
-Not installed by design. DT's built-in `teacher` persona is already Socratic; adding a second Socratic skill risks changing its default teaching behavior. If you later want it, install into the workspace `skills/` folder and review `always` before enabling.
+- Target: the system workspace skill catalog: `<DEEPTUTOR_DATA>/data/user/workspaces/<system-workspace-id>/skills/socratic-midwife/` (find the id with `SELECT id,payload FROM workspaces` in `.runtime/workspaces.sqlite3`, kind = system).
+- Steps:
+  1. Copy the folder.
+  2. DT reads the catalog live; no restart needed. Do NOT set `always: true`.
+- Verify: in DT say `用苏格拉底追问：<topic>`; it should load the skill and ask one question.
+- Rollback: delete the folder.
+- Notes: DT has no slash commands. Its model reads only name + description and calls `read_skill`, so triggering is description-based and slightly softer than a hard command. Keep `description` explicit about when to use and when not to.
 
 ## Agent self-install prompt
 
